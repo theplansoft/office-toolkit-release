@@ -1,6 +1,8 @@
-# Office Toolkit 배포 파일
+# Trimfolio 배포 파일
 
-PowerPoint·PDF·Excel 문서 작업을 돕는 Windows용 도구 모음 **Office Toolkit**의 설치 파일과 업데이트 정보(`latest.json`)를 두는 저장소입니다. 소스 코드는 여기에 없습니다.
+PowerPoint·PDF·Excel 문서 작업을 돕는 Windows용 도구 모음 **Trimfolio**의 설치 파일과 업데이트 정보(`latest.json`)를 두는 저장소입니다. 소스 코드는 여기에 없습니다.
+
+Trimfolio는 Office Toolkit의 새 이름입니다. 지금 게시된 1.3.1까지의 설치 파일과 설치된 프로그램에는 옛 이름 Office Toolkit이 쓰입니다.
 
 ## 설치
 
